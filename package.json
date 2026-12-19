@@ -1,0 +1,13 @@
+
+{
+  "name": "nuvio-arabic-addon",
+  "version": "1.0.0",
+  "description": "Arabic streams addon for Nuvio",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
