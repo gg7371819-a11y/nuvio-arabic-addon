@@ -1,0 +1,18 @@
+
+{
+  "id": "com.egypt.nuvio.arabic",
+  "version": "1.0.0",
+  "name": "Arabic Streams",
+  "description": "Arabic HTTP streaming sources for movies and series",
+  "resources": [
+    {
+      "name": "stream",
+      "types": ["movie", "series"]
+    }
+  ],
+  "types": ["movie", "series"],
+  "catalogs": [],
+  "behaviorHints": {
+    "p2pNotSupported": true
+  }
+}
